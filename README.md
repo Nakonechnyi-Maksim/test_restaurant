@@ -1,40 +1,36 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/pages/api-reference/create-next-app).
+# Процесс разработки с ИИ
 
-## Getting Started
+## Использование ИИ при разработке
 
-First, run the development server:
+- Интерфейс приложения и логика были сгенерированы с помощью ИИ
+  - Доработка уже была произведена в ручную
+- ИИ помог создать структуру таблиц, форму бронирования и аналитику
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+## Что особенно помогло
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+- Быстрая генерация начальной архитектуры
+- Упрощение бизнес-логики
 
-You can start editing the page by modifying `pages/index.tsx`. The page auto-updates as you edit the file.
+## Экономия времени
 
-[API routes](https://nextjs.org/docs/pages/building-your-application/routing/api-routes) can be accessed on [http://localhost:3000/api/hello](http://localhost:3000/api/hello). This endpoint can be edited in `pages/api/hello.ts`.
+- Без ИИ: около 8–10 часов.
+- С ИИ: около 3–4 часов.
+- Экономия: примерно 60% времени.
 
-The `pages/api` directory is mapped to `/api/*`. Files in this directory are treated as [API routes](https://nextjs.org/docs/pages/building-your-application/routing/api-routes) instead of React pages.
+# Описание продукта
 
-This project uses [`next/font`](https://nextjs.org/docs/pages/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Целевая аудитория
 
-## Learn More
+- Менеджеры и сотрудники ресторана
+- Небольшие рестораны без POS-систем
 
-To learn more about Next.js, take a look at the following resources:
+## Проблема
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn-pages-router) - an interactive Next.js tutorial.
+- Нет простого способа управлять бронированиями и посадкой гостей
+- Трудно быстро понять, какие столы свободны
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## Метрики успеха
 
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/pages/building-your-application/deploying) for more details.
+- Снижение времени на посадку клиента
+- Меньше ошибок при распределении столов
+- Повышение удовлетворенности гостей
